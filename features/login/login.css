@@ -1,0 +1,198 @@
+#toggleText {
+  text-align: center;
+  margin-top: 1.5em;
+  color: #5d73de;
+  font-size: 1rem;
+  line-height: 1.6;
+  transition: font-size 0.3s ease;
+}
+
+#toggleText a {
+  color: #6a82fb;
+  text-decoration: underline;
+  font-weight: 500;
+  transition: color 0.3s ease;
+}
+
+#toggleText a:hover {
+  color: #a259c6;
+  text-decoration: none;
+}
+
+body.dark-mode #toggleText {
+  color: #fffffff2;
+}
+
+body.dark-mode #toggleText a {
+  color: #72a8ff;
+}
+
+body.dark-mode #toggleText a:hover {
+  color: #fcb7ff;
+}
+
+#choice-buttons {
+  margin-top: 1.5em;
+}
+
+#choice-buttons button {
+  padding: 12px 30px;
+  border: none;
+  border-radius: 30px;
+  background: linear-gradient(45deg, #fcb7ff, #72a8ff);
+  color: white;
+  font-size: 18px;
+  cursor: pointer;
+  position: relative;
+  transition: all 0.4s ease;
+  overflow: hidden;
+  margin: 0 10px;
+}
+
+#choice-buttons button::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 100%;
+  height: 100%;
+  background: rgba(255, 255, 255, 0.4);
+  transform: skewX(0deg);
+  transition: 0.6s;
+}
+
+#choice-buttons button:hover::before {
+  left: 100%;
+}
+
+#choice-buttons button:hover {
+  transform: scale(1.1);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.4);
+}
+
+body.dark-mode #choice-buttons button {
+  background: linear-gradient(45deg, #ff788f, #9c9dff);
+  color: #fff;
+}
+
+#user-form {
+  background: rgba(255,255,255,0.85);
+  border-radius: 18px;
+  box-shadow: 0 8px 32px #c2e9fb55;
+  padding: 2em 2.5em;
+  margin-top: 1em;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-width: 320px;
+}
+
+#user-form h2 {
+  color: #a259c6;
+  margin-bottom: 1em;
+}
+
+#user-form label {
+  display: block;
+  text-align: left;
+  width: 100%;
+  margin-left: 0;
+  color: #6a82fb;
+  font-size: 1rem;
+  margin-top: 1em;
+  margin-bottom: 0.3em;
+  align-self: flex-start;
+}
+
+#user-form input[type="text"],
+#user-form input[type="password"] {
+  width: 100%;
+  padding: 0.6em 1em;
+  border: 1px solid #e0c3fc;
+  border-radius: 12px;
+  background: #f8e1f4cc;
+  margin-bottom: 0.7em;
+  font-size: 1rem;
+  outline: none;
+  transition: border 0.2s;
+}
+
+#user-form input[type="text"]:focus,
+#user-form input[type="password"]:focus {
+  border: 1.5px solid #a259c6;
+  background: #fff;
+}
+
+#login p {
+  color: #5d73de;
+}
+
+body.dark-mode #login p {
+  color: #fffffff2;
+}
+
+@media (max-width: 768px) {
+  #login {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 1rem;
+    text-align: center;
+    box-sizing: border-box;
+  }
+  #user-form {
+    margin: 0 auto !important;  
+    width: 95% !important;
+    max-width: 400px !important;
+    padding: 1.5em 1.2em !important;
+  }
+
+  #toggleText {
+    font-size: 0.85rem !important;
+  }
+
+  #choice-buttons button {
+    min-width: 120px !important;
+    padding: 10px 20px !important;
+    font-size: 15px !important;
+    margin: 2px;
+  }
+}
+
+@media (max-width: 480px) {
+  #login {
+    padding: 0.8rem;
+  }
+  #user-form {
+    width: 98% !important;
+    padding: 1.2em 1em !important;
+  }
+
+  #user-form h2 {
+    font-size: 1.3rem !important;
+  }
+
+  #user-form input[type="text"],
+  #user-form input[type="password"] {
+    font-size: 0.9rem !important;
+    padding: 0.5em 0.8em !important;
+  }
+
+  #toggleText {
+    font-size: 0.8rem !important;
+  }
+
+  #choice-buttons {
+    flex-direction: column !important;
+    margin: 2px;
+  }
+
+  #choice-buttons button {
+    width: 100% !important;
+    max-width: 100% !important;
+    font-size: 14px !important;
+    padding: 10px 15px !important;
+  }
+}
